@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "Md50InrL3ay3YdFssGgeZ76kp1ZIJGVXVqCj0VNT1oE=",
+  "Source": "CalculationSummaryApi",
+  "BasePath": "_content/CalculationSummaryApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
